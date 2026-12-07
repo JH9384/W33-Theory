@@ -1,0 +1,293 @@
+# Decision table: which measurement decides which completion (Claude track, as of Pass 12780)
+
+## Snapshot 2026-11-23 (through Pass 12740)
+
+| item | status |
+|---|---|
+| Inputs | M_t = 172.80 ± 0.26 (toponium-corrected); μ₀ = 2.5×10¹⁰ GeV; SM vacuum 2.7–4.5σ from absolute stability (P = 3×10⁻⁶ to 3×10⁻³) |
+| A | strained (12725): with M_t = 172.80, f_a = μ₀ = 2.5×10¹⁰ GeV gives m_a ≈ 230 μeV and an axion that is only 19% of the DM; full DM needs M_t ≈ 172.38 (0.8–1.6σ low); **rescued** by pre-inflation misalignment at θᵢ ≈ 0.992π (1% tuning; Pass 12726), which needs inflation below H_I ≈ 1.4×10⁵ GeV (isocurvature, Pass 12727); generic low-scale inflation then gives n_s 4.7–6.5σ below ACT, so A needs a second tuning (quadratic hilltop) (Pass 12728) |
+| B′ | y′ ≈ 0.496 (flat R = 0.009–0.2 μm); dimension must be static today (a DESI-rate radion violates lunar ranging by 38×); Casimir quintessence needs 2×10⁻⁸ tuning at R ≤ 0.2 μm; decisive test is a Belle II inclusive B → baryon + missing-energy search |
+| Hybrid | Q + U pseudo-Goldstones (gauged SO(10), 45 + 54 vacuum, anomaly-free Z₁₀); the uncoupled accidental symmetry also leaves a light vectorlike 5 + 5̄ (Higgs doublets + d^c triplets), which **unifies (δ = +0.25)**; open problem: TeV triplets need \|y_qq·y_ql\| ≲ 2×10⁻²⁵ (a symmetry forbidding one coupling); y′ ≈ 0.46 (gauge mediation), falling with M_VL; no proton decay at Hyper-K from dimension 6 |
+| Hybrid update (12722) | the light-5 + 5̄ variant is disfavoured: seesaw-induced triplet couplings + proton stability force Σm_ν ≥ 0.08 eV > DESI's 0.064 (minimal flavour), and its y′ (≈0.50) coincides with B′'s; the Q + U-only variant (y′ ≈ 0.46) remains, with doublet–triplet splitting open |
+| B′ dark energy (12722) | static radius + uncoupled thawing quintessence: Δχ² = 2.2 better than ΛCDM (DESI full CPL: 6.3) |
+| Universal falsifier (12723) | for any quartic-zero completion with one TeV vectorlike family the needed y′ never drops below 0.41 (μ_match 10⁷–10¹³): a measured y′ < 0.41 kills the whole class; with M_t, scheme, α_s and threshold uncertainties the floor is 0.40 (95%: 0.35–0.47), so **y′ < 0.35** is the robust falsifier (Pass 12724) |
+| B′ dark sector (12723) | static radius + DM-coupled quintessence (β ≈ 0.1): χ² 2.0 vs ΛCDM 6.3 with phantom crossing; energy flows DM → DE, so the dark baryon cannot be all of the DM; S8: **raised** by 1.3% (linear growth, Pass 12724 corrects 12723's proxy); ψ carries ≤ 80% of the DM; Belle II covers 62–89% by ~2042 |
+| Hybrid DT splitting (12723) | orbifold S¹/(Z₂×Z₂′) in the window 10 ≲ M_*R ≲ 100 (KK thresholds narrow it to M_sR ≈ 10–15, Pass 12724) also gives the brane separation that protects the accidental SO(10) |
+| B′ dark sector (12725) | coupling only the ≥ 20% second component (β ≈ 0.3) fits DESI (χ² 3.0) with σ8 unchanged (0.995) |
+| Hybrid orbifold (12725) | SO(10) parity-class KK thresholds shift α₃⁻¹ by −1.5 already at M_sR = 10: tension with geometric protection; O(1.2–1.5) brane kinetic terms on SU(4) or SU(2)_L would repair it (Pass 12726), but radiative brane terms add a further −1.9, so the repair needs ~4.5× natural size (Pass 12727) |
+| Timeline (12728) | parameter space probed — 2032: B′ 44%; 2035: A 60%; 2042: B′ 78%, hybrid 11%; 2045: A 96%; FCC-hh (2070s): B′ and hybrid 100% |
+| Orbifold correction (12729) | **orbifold numbers of 12724–12727 withdrawn**; literature formula (Contino–Pilo–Rattazzi–Trincherini) gives +(6/7) ln(ΛR)/2π = +0.31 to +0.63 for ΛR 10–100, the size of the hybrid's mismatch: route reopened |
+| A evidence (12729) | tuned-inflation route 0.003–0.026 (below B′); untuned escape with a PQ field of 0.01–0.7 M_Pl during inflation |
+| Hybrid orbifold window (12730) | literature threshold cancels the +0.26 mismatch at ΛR ≈ 6.7 (|δ| < 0.1 for 3–14), overlapping protection at ΛR ≥ 9.8: consistent at ΛR ≈ 10–14 (one loop); at two loops |δ| ≤ 0.1 for ΛR ≳ 10 with M₁₂ ≈ 10¹⁷ (Pass 12731); DM: gaugino by freeze-in or axion (a higgsino needs μ ≳ 8e10, Pass 12731) |
+| B′ and N_eff (12730) | at most ΔN_eff ≈ −0.06 (T_RH > 5.96 MeV ↔ N_eff > 2.98): does not explain the hint |
+| Hybrid proton decay (12732) | orbifold KK X,Y at M_c ~ 1e16 give τ ~ 1e33–1e34 yr with matter on the GUT brane (below Super-K): matter must sit on the SM brane; corrects the earlier 'no signal' |
+| Evidence (12733, explicit factors) | A-escape 0.008–0.057 ≈ B′ 0.007–0.055 > hybrid 0.0008–0.006 (bino freeze-in is tuned, ×0.008); none above the SM; supersedes 12732's heuristic ranking |
+| Universal falsifier (12732) | (Σ y⁴)^{1/4} < 0.35 over families and chiralities (floor ≈ 0.40·N^(−1/4)) |
+| B′ and Belle 2026 (12733) | B⁺ → p X_inv excludes minimal mesogenesis for m_ψ > 2.5 GeV: mesogenesis ≤ 50% of DM, coupled component ≥ 50% (still fits DESI) |
+| Hybrid vs B′ | FCC-hh with a 3 TeV partner: Bayes factor ≈ 45 either way |
+| Ternary | wins: PAM3 links, memory-bound and weight-stationary NN inference, attention (full precision with 45% zeros, with curriculum training), carry-free arithmetic, flash at ~3×10⁴ cycles; loses: on-chip logic energy, analog crossbars, ECC per SNR, qutrit hardware (needs gate error within 1.26× of qubits; transmons 4.5–9×, ions 20–70×) |
+
+**Not a theory of everything.** This is a map of three candidate completions of the Standard Model built around the zero of the Higgs quartic coupling near 10¹⁰–10¹¹ GeV, and of the experiments that decide between them. It summarises Passes 12684–12718.
+
+## The three completions
+
+| | A | B′ | Hybrid |
+|---|---|---|---|
+| Idea | intermediate-scale axion (PQ at ~f_a) plus seesaw leptogenesis | micron-to-nanometre dark dimension plus a TeV top partner plus B-mesogenesis | E₆ SUSY at M_SS ~ 10¹⁰ plus TeV vectorlike Q + U as pseudo-Goldstones |
+| Dark matter | axion | dark baryon ψ (mesogenesis) | generic (LSP/other) |
+| Baryon asymmetry | leptogenesis (MFV tree splittings, 7–9% of space) | B-mesogenesis at T_RH = 6–17 MeV | standard (not specified) |
+| Key parameter | f_a, g_aγγ = 0.4–1.7 g_KSVZ | y′ = 0.49–0.51 (flat), R = 0.009–0.2 μm | y′ = 0.45–0.48, falling with M_VL |
+| Naturalness issue | none severe | narrow surviving range (λ ∈ [10⁻⁴, 2.3×10⁻³]) | accidental SO(10) protected to dimension 11 (Z₁₀ or brane separation) |
+| Evidence vs SM today | 0.03–0.23 | 0.006–0.044 | 0.1–0.75 (if the mechanism holds) |
+
+## The experiments
+
+| measurement | expected timing | A | B′ | Hybrid |
+|---|---|---|---|---|
+| FCC-ee short-distance m_t (σ ≈ 0.04 GeV) | 2040s | needs λ to cross zero: decided at 18σ | same | same |
+| HL-LHC vectorlike-quark search to ≈2 TeV | 2030s | — | discovery possible (≥ 1.74 TeV) | discovery possible |
+| Belle II inclusive B → baryon + missing energy (≈10⁻⁷) | 2030s | — | **covers 56–100%** | — |
+| Belle II exclusive ψΛ, ψp at 10⁻⁸–10⁻⁹ | 2030s | — | 83–100% | — |
+| FCC-hh y′ and M_VL | 2060s | — | y′ = 0.49–0.51, flat in M_VL | y′ ≈ 0.47 − 0.015 per TeV |
+| Hyper-K / DUNE proton decay | 2030s | — | — | **no signal** (τ ≈ 4×10³⁶ yr) |
+| Haloscopes near 100 μeV (MADMAX, ALPHA) | 2030s | axion at g = 0.4–1.7 g_KSVZ | — | — |
+| Short-range gravity, 10–200 nm | — | — | invisible (≥ 10⁸ below reach) | — |
+| Simons Observatory N_eff | late 2020s | low-N_eff hint (−2σ) unexplained by all | | |
+
+## Which result kills which model
+- **FCC-ee finds the vacuum absolutely stable** (M_t ≤ 170.98 GeV): all three are gone, since the quartic zero they rely on doesn't exist. About 1% likely today.
+- **No vectorlike quark below ~6 TeV at FCC-hh:** B′ and the hybrid lose their TeV partner. A survives.
+- **A vectorlike quark with y′ ≈ 0.49–0.51 and no M_VL dependence:** B′ is favoured, at a Bayes factor of about 45 against the hybrid. Belle II must then see B → ψ + baryon.
+- **A vectorlike quark with y′ falling as 0.47 − 0.015·(M_VL/TeV − 1.74):** the hybrid is favoured (about 45:1).
+- **Belle II sees nothing at 10⁻⁸ (inclusive):** B′ is dead.
+- **Hyper-K sees proton decay:** the hybrid (τ ≈ 4×10³⁶ yr) is disfavoured.
+- **A haloscope finds an axion at 40–180 μeV with g ≈ g_KSVZ:** A is strongly favoured.
+
+## Side track: ternary computing (Passes 12708–12717)
+
+| domain | verdict |
+|---|---|
+| radix economy (cost ∝ r) | 3 is optimal only for SNR ≳ 9; binary below that |
+| on-chip logic energy | binary wins by 2.5× |
+| chip-to-chip links | PAM3 optimal in a narrow band (GDDR7, USB4 v2, Thunderbolt 5 ship it) |
+| addition / multiplication | carries 3.5× shorter; carry-free signed-digit; multiplier tree 6 vs 8 levels |
+| NN weights, memory-bound | on the energy–accuracy front (48 pJ/weight vs 240 for int8) |
+| NN weights, weight-stationary digital | ternary wins below 0.073 pJ/bit |
+| analog crossbars | not cheaper per operation than binary |
+| attention | ternary matches full precision with 50% zeros; binary fails |
+| flash / ECC | +61% bits per cell, at the cost of ~6 dB SNR and extra reads |
+
+## Lepton triangle (new track)
+
+| item | status |
+|---|---|
+| Koide as a triangle with flux (12734) | Koide Q = 2/3 (−0.4σ) and flux δ = 2/9 = Q/3 (+0.4σ) predict m_τ = 1776.969 / 1776.967 MeV; look-elsewhere z ≈ 2.3 (Q) / ≈ 4.5 (both, a posteriori); pole masses only (MS-bar Q = 0.6678); neutrino Koide Σ = 59.3 meV (NO) |
+| Blind calibration (12735, pre-registered) | 0/13 natural trios hit a simple number (Q or δ); lepton Koide stays unique |
+| Zero mode (12735) | B² = 2 triangle has a zero mode at δ = π/12; electron = detuning (98% of offset); 2/3 rad is not a Z3 or qutrit phase |
+| Decisive tests (12735) | m_τ at 10 keV (3.9σ if PDG central holds); neutrino Koide: m_ββ 1.3–4.0 meV, JUNO ordering, Σ ≈ 59 meV |
+| One relation (12736) | total flux = Koide ratio (3δ = Q) plus m_e/m_μ gives Q = 2/3 to 1e-7 and m_τ = 1776.967; conditional z ≈ 5.1 (a posteriori); not exact (m_e 1e-5 residual); quarks don't share it |
+| Neutrinos under flux = Q (12737) | zero-parameter NO, Σ = 70.5 ± 0.5 meV (above DESI ΛCDM 64; allowed w₀w_a); Koide-2/3 variant 59.3 meV |
+| No-go (12737) | no invariant of the ring gives Φ = Q at an extremum; needs an explicit flux action |
+| Prior art (12738) | circulant equipartition: Strumia 2610.10696; δ = 2/9: Brannen–Rosen, Żenczykowski; 9.83e-6 residual: Shulga 2605.10245. New: Φ = Q rule, ν prediction, no-go, blind tests |
+| Φ = Q on blind trios (12738) | 0/13; rule is lepton-specific; DESI ΛCDM Δχ² = 2.1 for its ν sum |
+| Link to quartic zero (12739) | none: running Q = 0.66783 at all scales; lepton track closed as a side result |
+| Ternary adder (12739) | 3.3× more binary gates; carry chains 2.4× shorter (corrects 3.5×) |
+| B′ coupled component (12740) | must be a light boson, 5e-21 eV < m < 0.02 eV (GeV coupled DM is radiatively off by 5e42) |
+| Hybrid + axino (12740) | evidence 0.006 → 0.034 (W = 15); shares f_a = μ0 axion with A |
+| A's axion target (12740) | 230 μeV = 55.6 GHz; g_eff (19% DM) 3.9e-14 KSVZ; MADMAX 2030s; above ALPHA |
+| One axion for A and B′ (12741) | no in field theory (PQ radial mode overshoots by 2e84); only if f_a is set by the quintessence modulus; 50% needs θ_i = 0.94π |
+| Light axino (12741) | needs m₃/₂ ≥ 2e6 GeV sequestered to 3e-10 and KSVZ quarks < 85 TeV; hybrid+axino evidence 0.034 → 0.008 |
+| B′ light boson vs DESI (12741) | χ² 1.8 (ΛCDM 6.3); wave suppression at k ≥ 490 h/Mpc, off S8 scales |
+| B′ vs streams (12741) | survivors need force ≤ 4%: f = 1, β = 0.1 best; a 19% coupled fraction needs ~8% for its best fit |
+| Ternary radix (12741) | 3 levels optimal only for SNR 21.3–24.0 dB (GDDR7 PAM3); weights pack 5 trits/byte at 99.1% |
+| Streams, partial coupling (12742) | satellite feels ε = 2(fβ)², the same fβ DESI measures; B′ ε ≈ 0.02 vs toy threshold 0.14 (KK 4%): not decisive |
+| Geometric axion (12742) | K = −k ln(S+S̄): β = √(2/k); 19% axion with k = 3–7 fits DESI (χ² 2.0–2.1) at ε ≤ 0.05 → A+B′ merger viable if the modulus avoids SM gauge kinetics |
+| KSVZ quark window (12742) | 10–85 TeV (M_Q > T_R, decays via mixing); hybrid+axino evidence 0.004 → hybrid retired |
+| Mesogenesis share (12742) | ≥ 20% (dark baryons ≥ 1 GeV); coupled fraction 0.5–0.8 if not the axion |
+| Coded ternary (12742) | smallest near-capacity alphabet = 3 only for SNR 3.5–7.5 dB |
+| Axion fraction (12743) | 2025 string spectrum (2502.02398): A's 230 μeV axion = 36–219% of DM (was 19%); A needs the low half of the range |
+| Merger vs growth (12743) | **excluded**: fβ ≥ 0.15 raises S8 3–10%, every merger point worse than ΛCDM (best +1.5) |
+| B′ vs growth (12743) | fβ = 0.06–0.10: Δχ² −2.8 to −4.1 vs ΛCDM incl. RSD + KiDS; window 0.06 ≲ fβ ≲ 0.12 |
+| Varying α (12743) | d ln α/dφ < 7e-7 (clocks 2014) … 9e-9 (newest); KSVZ threshold leak 3–4e-4 → coupled decay constants must be geometric |
+| B′ boson identity (12743) | geometric ultralight ALP, f ~ 1e14–1e16 GeV, Λ_h 0.5 keV–3 MeV, β 0.12–0.20 |
+| Ternary per joule (12743) | binary wins power-limited (R ≤ 0.5); PAM3 saves 1.4+ dB at R ≈ 0.9–1.2 (bandwidth-limited wires) |
+| CMB-anchored BAO (12744, CAMB) | B′ best at fβ ≈ 0.03–0.06 with β²f ≲ 0.005 (Δχ² ≈ −18 to −19 vs ΛCDM, indicative); β²f ≳ 0.01 fails catastrophically; uncoupled thawing worse than ΛCDM |
+| S8 with DES Y6 (12744) | fβ = 0.10 loses its growth advantage (−2.8 → −0.1); fβ ≤ 0.06 untouched |
+| B′ ALP detection (12744) | survives ~3e-19–6e-13 and 2e-11–2e-2 eV; edges: dwarf heating, stellar-BH superradiance/LIGO CW, 0.02 eV ceiling |
+| A overclosure (12744) | P(axion ≤ 100%) 0.53–0.77 → A evidence 0.030–0.043; B′ (0.055) now leads |
+| PAM3 FEC (12744) | ternary-native code gains 0.9 dB over binary LDPC on GDDR7's 8-of-9 map; gap to PAM4 1.5 → 0.6 dB |
+| Real DESI DR2 cov + Pantheon+ (12745) | B′ best Δχ² −18.3 (BAO −16.9, SN −1.4); ω_m profiled −18.0; β²f ≥ 0.008 still fails |
+| Anchored B′ growth (12745) | σ8 ×0.99, S8 0.818, fσ8 −3% at z = 0.3, C_L^φφ ×0.96: eases S8, pulled by CMB lensing; net growth −2 to +1 |
+| Dated B′ falsifier (12745) | DESI Y5/Euclid fσ8 2–3% below Planck-ΛCDM at z < 0.7 + lensing amplitude 2.5–3.5% low |
+| Pre-inflation A (12745) | θ_i = 0.992π, H_I < 2e6 GeV; Higgs inflection at μ0 needs ε ~ 5e-32 |
+| ACT DR6 + Planck lensing (12746) | B′ C_L^κκ ×0.96–0.99 costs +1.4 to +6.6; anchored nets −9 to −12 |
+| Distance-prior MCMC (12746) | ω's free: Δχ² −8.0 (3 params); fβ 95% [0.011, 0.062], β²f < 0.007; ΔAIC +2, ΔBIC −14, ln B ≈ +2.7 → net with lensing ≈ −5 (hint) |
+| BitNet energy (12746) | ternary ×2.5 vs INT4 per MAC, all from 1.6-bit storage; multiplier-free MAC is 0.4% |
+| Joint MCMC with lensing (12747) | ΛCDM 1404.7; w₀w_a −8.8 (2 params, w₀ −0.85, w_a −0.54, ΔAIC +4.8); B′ −5.8 (3 params, ΔAIC −0.2, lensing +3.1) → B′ coupled DM "allowed, not favoured" (fβ ≲ 0.06) |
+| y′ floor vs M_VL (12747) | 0.413 (1.74 TeV) → 0.373 (4 TeV); hits the 0.35 falsifier near 6.5 TeV — quote the falsifier as y′_floor(M_VL) |
+| Native ternary cell (12747) | 1.585 b/cell but 0.79 b/sense op and half the margin; packing loses 0.9% |
+| Apparent crossing (12748) | B′ best gives DESI-shaped w_app (−0.92 today, crosses at z ≈ 0.8, −1.07 at z = 2) at half the w₀w_a amplitude; β < 0 never crosses |
+| Signed β (12748) | best still β = +0.075 (χ² 1399.1 ≈ B′); β < 0 only near ΛCDM |
+| y′ floor band (12748) | 1.74 TeV: 0.397 (0.346–0.454); 6 TeV: 0.344 (0.265–0.400); 8 TeV: 0.331 |
+| Collider reach (12748) | HL-LHC pair ~2–2.3 TeV; FCC-hh pair ~8–11 TeV covers the whole floor-relevant range; κ ~ 0.02–0.04, Δκ_t ~ 1e-4–1e-3 (unmeasurable) |
+| Ternary codes (12748) | Golay [11,6,5]₃ dense (1.16 cells/bit) but 3-level cells err 80–2000× more at equal swing |
+| Late-switch coupling (12749) | best χ² 1397.07 (Δ −7.6, 4 params), lensing cost → 0; still behind w₀w_a per parameter; z_t at prior edge |
+| Falsifier curve (12749) | y′_floor = 0.447 − 0.054 ln(M/TeV) (median), lower 2.5% 0.401 − 0.092 ln M; 0.35 at 6.1 TeV |
+| μ0 (12749) | SM-fixed: 2.5e10 GeV (×2–3 per σ(M_t)); no meaningful numerology |
+| Asymptotic safety (12749) | λ(M_Pl)=0 needs y′_AS = 0.464–0.431 (1.74–4 TeV), 0.05–0.06 above the μ0-criticality floor → FCC-era discriminator |
+| Trits in QG (12749) | QNM → T_H ln 3 (+0.28% extrapolated); LQG counting bit-like (γ 0.2375 vs 0.1236); smallest perfect tensor AME(4,3) is ternary; RT min-cut with trits exact |
+| Qudits (12749) | hashing thresholds rise with d; uncoded GKP at 1% error: max d = 3 exactly at ~10 dB (today's frontier) |
+| Qutrit HaPPY tile (12750) | AME(6,3) graph state found; tree erasure threshold 0.232 (d-independent) → 58% more info per leg |
+| AS vs criticality (12750) | gap Δy′ ≈ 0.05–0.06; impossible today; FCC-ee inputs + y′ at ±0.016–0.018 → 3σ |
+| Flexible late coupling (12750) | χ² 1396.16 (Δ −8.5, 5 params, ΔAIC −1.5) ≈ w₀w_a fit but Occam-disfavoured → B′ cosmology closed |
+| RN black holes (12750) | asymptotic Re ω/T_H → ln 5 as Q→0, wanders at larger Q: the ln 3 trit is Schwarzschild-only |
+| Qudit roadmap (12750) | d=4 at 10.0 dB (now), d=6 at 11.8 dB (~2026), d=8 at 13.0 dB (~2028) for 1% uncoded error |
+| Qutrit HaPPY (12751) | [[5,1,3]]₃ verified (distance 3); two-layer patch recovers the centre from 9/20 legs, same as qubits |
+| Multiple-point principle (12751) | tangency at μ0 leaves M_VL free; tangency at M_Pl never happens (β_λ(M_Pl) +7–9e-4 for 1.7–1000 TeV) |
+| Kerr QNMs (12751) | overtones → mΩ_H (a = 0.3/0.5/0.7), not T_H ln 3: trit is Schwarzschild-only |
+| Outside note (12751) | NOTE_DRAFT_AS_vs_criticality.md written for collider and asymptotic-safety theorists (not sent) |
+| AS with universal f_y (12752) | joint fixed point forces y′(M_Pl) = y_t(M_Pl): y′_low 0.59–0.85 and λ(M_Pl) −0.08 to −0.20 → **incompatible** with the top-partner completion |
+| y′ at FCC-hh (12752) | Γ/M ≈ 0.3% (unresolvable); single production is systematics-limited: δy′ ±0.010 (5%) to ±0.028 (10%) |
+| Other-track scalars (12752) | W33 constituent scalars at 1e5–1e13 GeV with portal 0.1 shift the floor by −0.01 to −0.05 |
+| FLM in qutrit code (12752) | S(A) = 2 log₂3 + S_bulk(wedge) exactly |
+| Floor to 30 TeV (12752) | median 0.450 − 0.057 ln M; 95% band 0.09–0.37 at 30 TeV |
+| AS no-go robustness (12753) | no hypercharge rescues it (smaller Y → y′ flows to 0; larger → y′ > y_t); two-loop condition = one-loop lock (y′_low 0.8309) |
+| Other-track portal (12753) | only gauge-induced (κ_p ~ 0.02) → floor shift ~ −0.001 (negligible) |
+| JLMS in qutrit code (12753) | δ⟨K_A⟩ = δ⟨K_bulk⟩ exactly: the entanglement first law holds with 1/4G = ln 3 per bond |
+| FCC-hh y′ (12753, published σ) | ±0.017 reachable to ~2 TeV (tZ(νν) alone) or ~3 TeV (all channels) with ≤ 8% syst |
+| Decisive window (12754) | y′ measurable (±0.017) for M_VL ≲ 2.5 TeV; 3–10 TeV existence only; >10 TeV beyond FCC-hh |
+| Non-universal f_y (12754) | interacting fixed point needs larger partner charges → y′/y_t = 1.07–2.11; no 0 < y′ < y_t |
+| Qutrit stabilizer holography (12754) | 6- and 26-tile codes exact; RT integer entropies; centre recoverable from 38/80 boundary legs |
+| Portal rescue (12754) | nκ² 2.2–3.8 restores λ(M_Pl)=0 but λ dips to −0.05…−0.16 → unstable: fails |
+| Mixing partner (12755) | y′/y_t RG-invariant and λ depends only on ‖Y‖²: no AS lock, but no effect on μ0 → the AS no-go has no gap |
+| {5,4} qutrit HaPPY (12755) | 11 tiles, 25 boundary legs; centre recoverable from 12/25; S(L) slope drops to 0.6 beyond L = 7 |
+| Discrete black holes (12755) | S(boundary) = horizon bonds × log 3 exactly (5 and 10) |
+| Window vs limits (12755) | CMS Run 2 singlet T > 1.48 TeV; decisive window 1.48–2.5 TeV open |
+| Page curves (12756) | qutrit HaPPY codes give Page curves just below the random maximum (11 vs 12 trits at N = 25) |
+| Two-ring {5,4} code (12756) | 41 tiles, 126 legs, pure; centre recoverable from 41/85 boundary legs; S(L) still ~linear (no central charge claimed) |
+| HL-LHC statement (12756) | discovery to ~2.0 TeV, exclusion to ~2.25 TeV → no partner by ~2040 shrinks the decisive window to 2.25–2.5 TeV |
+| Coordination / notes (12756) | W33 portal-data request filed; qutrit-holography note drafted |
+| Three-ring {5,4} code (12757) | 201 tiles, 355 boundary qutrits: log law (S = 2.40 ln L + 0.35, residual 1.4 vs linear 26.3) → c_eff ≈ 7.2 (log-3 units, finite-size) |
+| Islands (12757) | hole decodable from radiation after 53–66 of 95 emissions, just after the Page peak (44–54) |
+| Portal-robust falsifier (12757) | robust exclusion if y′ < lower edge − 0.05 (e.g. 0.314 at 1.5 TeV) |
+| HL-LHC published (12757) | CMS FTR-22-002 discovery 1.44 TeV (< current 1.48): HL-LHC mostly extends exclusion (~1.8–2.0) → window ~1.9–2.5 TeV for FCC-hh |
+| Holographic radix economy (12758) | c_eff (log-d units) = 6.61±0.31, 6.81±0.33, 6.44±0.28 for d = 2, 3, 5 (radix-agnostic); c ln d / d peaks at d = 3 |
+| Islands, big hole (12758) | decoding at 0.59 (5-leg hole) and 0.72–0.79 (25-leg hole) of the boundary vs Page peak 0.47–0.54 |
+| Ternary Golay [[11,1,5]]₃ (12758) | perfect [11,6,5]₃ → CSS [[11,1,5]]₃; beats [[5,1,3]]₃ at all p ≤ 0.15 (pseudo-threshold > 0.15 vs 0.142) |
+| DNA trit (12758) | no-repeat constraint capacity = log₂3 exactly (Goldman rotating code is capacity-achieving) |
+| Qutrit SIC/MUB (12758) | Hesse SIC verified (overlaps 1/4); 4 MUBs {I, F, DF, D²F} |
+| Golay duel (12759) | fair CSS decoding: qutrit [[11,1,5]]₃ pseudo-threshold 0.136 vs qubit [[23,1,7]]₂ 0.102 (33 vs 46 levels); qubit better below p ≈ 0.06 |
+| Tile ↔ SIC symmetry (12759) | tetracode monomial automorphisms = 48 = GL(2,3); SL(2,3) core shared with the Hesse group 216 |
+| No-jump PAM3 (12759) | forbidding ±1 jumps: 1.27 b/sym, energy/bit 0.115 vs NRZ 0.50 and iid PAM3 0.21 |
+| Hardware radix (12759) | error per bit: qubit 0.003, qutrit 0.017 (ε ~ d^5.4); qutrit wins only below 0.48% two-qutrit error |
+| Paper draft (12759) | PAPER_DRAFT_holographic_radix_economy.md with 3 figures |
+| No-jump PAM3 code (12760) | 14 bits / 12 symbols (91.8% of capacity), energy/bit 0.117 vs GDDR7-style 0.232; simple 4b/4s code 0.141 |
+| Golay with noisy syndromes (12760) | qutrit [[11,1,5]] pseudo-threshold 0.041 vs qubit [[23,1,7]] 0.014 (10 vs 22 syndrome digits) |
+| Hardware crossover (12760) | qutrit per-bit 2Q error ×5.7 (SC) / ×23 (ions) worse; break-even 0.48% / 0.16% |
+| c validation (12760) | combined 6.60±0.18 vs analytic HaPPY 9/ln(2+√3) = 6.834 (pull −1.3), below bound 7.59 |
+| Transversal Cliffords (12760) | full SL(2,3) transversal on qutrit Golay [[11,1,5]]; only ±I on the [[5,1,3]] tile code |
+| W33 benchmark in the floor (12761) | 48 (3,2,1/6) at 2.5e9 + 96 (8,2,−½) at 2.1e12 GeV: floor +0.010 (gauge) and +0.03…+0.23 for portal 0.05–0.3; **portal effects raise the floor** (sign corrected) → the base 2.5% edge is a portal-proof exclusion line |
+| Golay distillation (12761) | strange-state threshold 0.387 but success 1/1728: ~1e6× more raw states per bit than 15-to-1 at ε0 = 1e-3 |
+| No-jump encoder (12761) | Verilog 4b/4s LUT (17 valid blocks → 16), E/bit 0.141, verified full-swing-free |
+| Edge-inflation c (12761) | 6.42 ± 0.25 vs JZE edge 6.234 (vertex: 6.60 vs 6.834) |
+| Golay-tile networks (12761) | 12-leg Golay tile imperfect (min 6:6 cut 4 trits) but chains keep 24/24 transversal Cliffords |
+| Two-sided falsifier (12762) | y′ above the scalars-only floor measures the W33 portal: y′ = 0.50 ± 0.017 at 1.74 TeV → κ ≈ 0.12 (< 0.15) |
+| Qutrit distillation with the SM code (12762) | [[15,1,3]]₃ (one SM generation minus νᶜ) as workhorse: 1.6–20× cheaper per bit than qubit 15-to-1, and works at δ0 = 0.3 |
+| Anomaly = triorthogonality (12762) | all 125 cubic sums over the 16 SO(10) weights vanish; removing νᶜ leaves all = −1 (the logical defect) |
+| Synthesised encoders (12762) | Yosys: 4b/4s enc 26 cells, dec 102; 9b/8s enc 728 |
+| 12-qutrit frontier (12762) | random graph states ≤ 65% perfect and 2/24 transversal; Golay 86% and 24/24 |
+| SM code rebuilt (12763) | sign-bit rows + weighted triorthogonality over GF(3): Z-distance 3, 50 weight-3 logical patterns on 25 supports → exactly 6.25 ε³, threshold 0.2298 (reproduces Prakash–Ramya) |
+| Four-fermion operators (12763) | 7 of 25 minimal supports are gauge-neutral, B- and L-conserving (L L e^c νᶜ, L Q d^c νᶜ, Q u^c L̄ ν̄ᶜ); 18 not neutral in this convention |
+| Three generations (12763) | Z3 family cubic sums ≡ 0 mod 3; flavour-universal 45-qudit code has d = 2 (direct sum keeps 3) |
+| No-jump eye (12763) | 1-tap ISI: eye ×1.14 / ×1.5 / ×4 at α = 0.1 / 0.2 / 0.3; opens a closed eye at α = 0.4 |
+| Essay (12763) | ESSAY_where_ternary_matters.md |
+| Operator reading robustness (12764) | 14/50 neutral in all 4 conventions; B/L reading flips (L-conserving vs ΔL = ±2) with the logical sign |
+| No proton-decay logical errors (12764) | zero gauge-neutral logical errors at weight 4 (110) and 5 (954) |
+| Generation-coupled code (12764) | universal + Z3-family-weighted rows: triorthogonal [[45,3,3]]₃ with 8 stabilizers (direct sum needs 12; universal-only d = 2) |
+| Link BER (12764) | plain slicer: no-jump cuts PAM3 SER up to ~700× (α 0.3); ideal DFE removes the difference |
+| Essay doc (12764) | https://claude.ai/artifact/6mwPFiU9qR5Z66QQt4jV9x (private until shared) |
+| Multi-output distillation (12765) | generation-coupled [[45,3,3]]: 7.50 ε³ per output (8 checks) vs direct sum 6.25 ε³ (12 checks); coupled errors correlated |
+| νSMEFT map (12765) | SM-code gauge-invariant minimal logical errors = field contents of O_LNLe, O_LNQd/O_LdQN, O_QuNL (scalar N-operators); no B violation |
+| Coding vs DFE energy (12765) | no-jump codec ~4 fJ/bit vs 1-tap DFE 83–250 fJ/bit (~20–60×), at 37% rate cost |
+| Falsifier doc (12765) | https://claude.ai/artifact/P45aDEpjJDgTxdmt9F59LC (private until shared) |
+| Other-track flavour filters (12765) | 144 projector chains, 0/8100 CKM pass; no Z3 stabilizer structure to map |
+| Scalar vs vector (12766) | 32 distinct weight-3 logical contents over all conventions; O_duNe (only single-N vector operator) never appears; two-N operators impossible -> code selects scalar single-N class |
+| Link with DFE + FEC (12766) | goodput (t=4, 64-symbol blocks, α=0.3): slicer no-jump 1.11/1.07/0.70 vs NRZ 0.875, PAM3 ≈0; real DFE PAM3 1.39/1.39/1.31 beats no-jump 1.11 |
+| Coupled code structure (12766) | [[45,3,3]] span = S15 ⊗ C[3,2,2] + 3 generation logicals (rank 11); min nonzero weight 14 |
+| SM-code doc (12766) | https://claude.ai/artifact/2kHsV4PQLwWtSMzH7pryAj (private until shared) |
+| Twisted-charge rule (12767) | SM-code logical errors <=> gauge-neutral AND w5-twisted charges vanish (exact, 100/100 patterns); O_duNe and O_uddN excluded |
+| Regenerated portal (12767) | kappa(M_Pl)=0 -> kappa(M_S) ~ -0.053, floor +0.019 (1.74 TeV) / +0.025 (4 TeV) ~ 1 FCC sigma; kappa(M_S)=0 -> < 0.002 |
+| Family ladder (12767) | S15 x [3,1,3]: d=2; x [3,2,2]: d=3, 7.50 eps^3, 8 checks; x I3: 6.25 eps^3, 12 checks |
+| RS chiplet (12767) | RS(15,13)/GF(16) 187+596 cells, verified exactly by linearity in Yosys eval; t=1 best at sigma 0.04, t=2-3 above |
+| Random tensors (12767) | Gaussian tree networks: info per dimension peaks at d=5, not 3 -> d=3 optimum needs min-cut-saturating tensors |
+| Cross-track (12767) | SM code locality N_Z=25 (w3), N_X=270 (w7); dressed [[15,1,4]] and Golay admit no transversal T; virtual ratios 1:3:9/4 |
+| Twist origin (12768) | twist along w4/w5 (electroweak SO(4)) -> exactly the scalar N-operators; along colour w1-3 -> O_duNe and B-violating O_uddN; rule D-parity invariant |
+| Reconstruction vs tiles (12768) | 55-leg {5,4} patch: perfect tiles threshold 26-36 (mean 30.5); random stabilizer tiles still recover from all starts, mean ~33 |
+| Portal UV boundary (12768) | full beta: kappa(M_Pl)=0 -> floor +0.046 (2.7 sigma); kappa(M_GUT)=0 -> +0.012; zero at M_S needs kappa(M_GUT)=+0.025; base lower edge stays portal-proof |
+| Link budget (12768) | jitter+crosstalk, real decoders: equal bit rate -> clean links all deliver, no-jump 9b8s lowest switching energy (0.124 vs NRZ 0.500); impaired -> NRZ / PAM3+DFE |
+| Clock gate (12768) | SM code charge spread: clock sqrt(15) larger than bare qutrit (sqrt(3) with weight-3 support charge); Faist bound 1/30 |
+| SM-code vertex gauge theory (12769) | K/J = 3.375-5.281 pure number (vs Golay 10.36 (D/g)^2); octahedron: SM -> smooth Higgs/confinement crossover, Golay -> sharp deconfinement peak |
+| E6 portal Clebsch (12769) | 78-channel overlaps -5/6 (2 copies), +7/6 (1 copy); 1-sigma window kappa(M_GUT) in [0, 0.04] -> |lambda_78| <= 0.02 |
+| Flipped SU(5) twist (12769) | logical = e^c; electroweak twist -> SMEFT scalars O_ledq, O_lequ(1,3) (+O_LNLe); colour twist -> B-violating O_duu |
+| Chiplet optimum (12769) | clean D2D @1e-12/1e-15: PAM3+RS(t=1) 7.8 fJ/bit at CV^2=16 fJ; no-jump 4b4s cheapest from CV^2 ~ 64 fJ; moderate/harsh need DFE or stronger FEC |
+| Reconstruction cost (12769) | random tiles widen transition 7 -> 18-24 legs and concentrate essential legs (Gini 0.71 -> 0.81-0.89) |
+| SM-code K/J universality (12770) | integer triorthogonality sums vanish -> same checks give [[15,1,3]]_p for every prime; weight-3 logical K/J census 27/8 : 49/12 : 169/32 = 9 : 12 : 4 for p = 3,5,7 and all twists |
+| Vertex-code torus spectrum (12770) | 2x2 torus: E1-E0 = 12J exactly for both codes; SM (12J = 2.94K) unique Higgs ground state for h/K <= 0.4, no topological window; Golay plateau to h/K ~ 0.2; pure gauge 243-fold manifold split ~ h^4 |
+| E6 index-exchange invariant (12770) | I_x = 0 on the -5/6 copies, 1/4 on the +7/6 copy -> 1-sigma band |2 lambda_78 + lambda_x/4| <= 0.04 (replaces 12769's |lambda_78| <= 0.02) |
+| Flipped Wilson ratios (12770) | C_ledq : C_lequ : C_LNLe = 6 : 8 : 8/3 -> eps_P : eps_S = 2 : 14; pion and beta-decay scalar bounds bite at comparable scales |
+| Equaliser-aware chiplet (12770) | moderate channel closes only with NRZ + 1-tap DFE + RS t=1 (22.9 fJ/bit at 10 fJ tap, 107 at 83 fJ); harsh: nothing; tap energy, not line code, decides |
+| Wedge bottlenecks (12770) | ~half of essential legs are interior; Spearman with own-tile perfectness -0.27..+0.28 -> set by deeper tiles |
+| Gauss-law Z3 tori (12771) | gauge-invariant sector, resolved by electric centre symmetry: 9 sectors, gap 6K; each sector splits as h^(shortest cut): 2x2 h^4 (exponent 4.2-4.5), 2x3 ratio 6-cut/4-cut = 0.0099 = h^2 at h/K = 0.1 |
+| Deconfinement vs K/J (12771) | 2x2 chi_F peak 0.6 (K/J=3), 0.87 (SM), >2 from K/J ~ 10-16, 4-6 for K/J >= 64; needs syndrome pattern ~(1, 2r/3, 2r/3): unbalanced high-degree checks, not SO(10)-spinor codes |
+| E6 d-tensor portal (12771) | I_d = 1/3 - O78/2 + I_x exactly (rank 3 on 243 states): no new direction; |2 lambda_78 + lambda_x/4| <= 0.04 is complete |
+| 12J Ramsey on qutrits (12771) | SM-code gap: 102 two-qutrit gates (contrast 0.90 at 1e-3, 0.26 at 1.3e-2); Golay plateau: >= 5400 gates, invisible |
+| Flipped vs pion, CORRECTED (12771) | eps_P^ee in [-1.5e-7, 7.1e-7] (interfering; 12770 used the wrong-flavour 2.8e-4 bound) -> eps_S = 7 eps_P <= 5e-6, pion beats beta Fierz ~600x; reach ~290 TeV vs 12 TeV |
+| Dynamical matter at SM K/J (12772) | with matter charge gap g: 9 sectors split ~7 J^2/g; at J = 12/49 topological for g = 3, 1 (spread/gap 0.03, 0.27), Higgs for g <= 0.3 (E1-E0 -> 12J); predicted crossover g* ~ 1.5 J ~ 0.37 confirmed; phase set by g/J, and the vertex-code model has g = 0 |
+| K/J vs presentation (12772) | all 25 SM-code logicals can be raised to K/J >= 16 by redundant check weight 8-19; full-row-space (projector) presentation gives K/J = 3 for every code (s_i = p^k - p^(k-1)) |
+| Gauge-invariant logical class (12772) | K/J = 169/32 class = exactly the hypercharge-neutral triples L L e^c, L Q d^c (with N: O_LNLe, O_LNQd; RPV lambda, lambda' content), all through e_L; weighting biases them only ~1.35x over charged |
+| Muon decay on O_LNLe (12772) | g^S_LR = -3/2 kappa, |g^S_LR| < 0.050 (TWIST final) -> Lambda/sqrt(C) > 0.95 TeV, irrelevant next to the pion (290 TeV) |
+| Full portal band (12772) | lambda_1 profiled: Delta = 2 lambda_78 + lambda_x/4 in [-0.056, 0.060] (1 sigma), [-0.088, 0.094] (2 sigma) |
+| J-amplified Ramsey (12772) | Z = Delta/12J flat under J -> A J at h/K = 0.1 (102 gates instead of 5414) but the +7 % deconfined-edge dressing at h/K = 0.3 is erased for A >= 4: cheap only where there is nothing to see |
+| Matter charge gap derived (12773) | conjugate logical of the SM code has weight 7 (hopping: 3) -> g_m = 66.6 g^7/Delta^6, g_m/J = (66.6/C_J)(g/Delta)^4; crossover needs g/Delta >= 0.31-0.43 (non-perturbative) -> SM-code vertices on the Higgs side, derived |
+| Universal crossover (12773) | 2x2 torus with matter: g* = 2.34 J (2.31-2.36 over J = 0.05-0.245, h/K = 0.1, 0.3) |
+| Chirality selection rule (12773) | all twists, standard and flipped: K/J 169/32 = the 4 holomorphic invariants (LLe^cN, LQd^cN); the mixed-chirality O_QuNL (x3) sits in 27/8; 49/12 holds none (corrects 12772) |
+| Copy-resolved portal band (12773) | Delta = 2 lambda_78 + lambda_x/4 in [-0.055, 0.056] (1 sigma), [-0.080, 0.083] (2 sigma); per-copy average was within ~10 % |
+| Differential Ramsey (12773) | phase differences among the 12 flat configurations vanish by symmetry; the 12772 "+7 %" was a multiplet beat; next: Ramsey between different symmetry components of the multiplet |
+| Balanced vertex codes (12774) | equal logical weights -> g_m/J pure number: ternary Golay [[11,1,5]] 292-1703, qutrit Shor [[9,1,3]] 12-108 (deconfined); all 16384 SM-labelled sign-bit codes have (dA, dB) = (3, 7): no balanced SM code |
+| Crossover = quantum Potts (12774) | h << K: flat manifold = Z3 quantum clock model on vertices with twisted bonds; g*/J = 2.36 (V=4), 2.37 (6), 2.56 (9), 2.61 (12); 2D transition first-order per literature |
+| 12-fold multiplet (12774) | 4th-order tunnelling splits 6+6 by 1.5e-3 K (h/K=0.3), 1.85e-5 (0.1), exactly J-independent; resolving it costs 6.7e5 (2.7e7) two-qutrit gates |
+| Holomorphic = SO(10)-Cartan neutral (12774) | gauge-neutral holomorphic triples + N have spinor-sign sum 0 -> s-patterns (1,3,4) or (2,3,3); mixed sum (2,2,2,2,2); top-class rule holds for all 16384 weight vectors c |
+| Parity-of-signs vertex codes (12775) | all 31 spinor-parity check functions, c = -w5 or 1: (dA, dB) census (1,3) x8400, (3,7) x13440, balanced 0: SM-labelled vertex codes stay Higgs-side |
+| Potts strips (12775) | 2xL: g*/J = 2.390, 2.404, 2.410 (L = 4-6), steepness flat 0.36-0.35: quasi-1D crossover; width-3 tori jump to >= 2.56; first-order test needs width >= 3 |
+| Multiplet transfer (12775) | product-state population transfer resolves the 1.5e-3 K splitting in 3.2e5 two-qutrit gates (dt = 0.2), half the Ramsey cost; dt >= 0.8 kills the resonance |
+| Colour twists (12775) | holomorphic L Q d^c N and d^c d^c u^c N (O_uddN, Delta B = 1) top class 169/32 under every colour twist; mixed invariants 27/8 |
+| Balanced SM code cross-check (12775) | other track r = c - a (weight 14): dA = dB = 3, C_m = 4, g_m/J 8-32.7 reproduced; > 3x every finite-size g*/J -> deconfined; cost: 14-body check |
+| Local balanced SM code (12776) | ancilla-chain split of the weight-14 check: pieces <= 7 keep (3,3) and deconfinement with max X weight 8 (= original); 8+6 split (16 qutrits, max X weight 9) keeps all 4 holomorphic invariants at weight 3, g_m/J 16-29 |
+| Width-3 Potts (12776) | 3x3 -> 3x4: steepness 0.369 -> 0.353, order-parameter jump 0.082 -> 0.078: no first-order sharpening up to V = 12 (weak first order, xi > 4) |
+| Exact vertex couplings (12776) | coset ED: balanced code g_m/J >= 8.96 (full), >= 3.66 (like for like) for g/Delta <= 0.5; original SM code crosses the band at g/Delta 0.19-0.42 (pert 0.31-0.45): corrects 12773 |
+| Multiplet transfer ceiling (12776) | exact 243-state H_eff: eps = 0, f_a couples to 5 off-resonant flat states -> max 0.565; 2-4 single-qutrit phase fields restore 0.94-0.98 at ~2.5e5 two-qutrit gates: corrects 12774 'decoupled pairs' |
+| Baryon vs portal coefficient (12776) | every holomorphic logical C = 1/3, (1,3,4); colour twists give C(uddN) = C(LQdN) -> Lambda_LQdN >~ 1e15 GeV; untwisted colour checks forbid O_uddN |
+| Consistent couplings (12777) | C_J must be the class sum (reps differ by stabilizers): R = C_m/C_J = Golay 16 (= 2^(d-1)), Shor 36 / 0.44 (orientation), balanced 15-qutrit SM 0.98 (NOT deconfined), local 8+6 SM 6.04 (deconfined, exact for g/Delta < 0.23); original SM code never reaches the band (exact max 0.37) |
+| Exact baryon protection (12777) | all 3^15 operators: untwisted code allows 1107 gauge-neutral operators, Delta B = 0 for every one; any colour twist allows 746 with Delta B != 0 (smallest Q-bar Q-bar d^c): colour-sign checks = exact baryon protection |
+| Transfer protocol, full model (12777) | 4 single-qutrit fields: max P_b 0.851 at dt = 0.2 (2.8e5 two-qutrit gates) vs bare 0.50; dt = 0.4 detunes (0.58); needs 2.5e-6 error per gate: not near-term |
+| Potts 3x5 (12777) | g*/J = 2.629, steepness 0.340: width-3 series 2.559/2.614/2.629 converges ~2.65, steepness falls 0.369 -> 0.340: no first-order sharpening to V = 15 |
+| Phase-interference caging (other track 2026-12-01e; confirmed and extended 12778) | Z3 link-drive phases make the hopping-class representatives interfere (matter class untouched): exact g_m/abs(J) balanced 15-qutrit 55-131 (was 0.58-1.05), local 8+6 50-775, ORIGINAL SM code 6.6-16.8 for g/Delta 0.2-0.3; robust to 0.3 rad noise (original code: ~0.05 rad); residual J phase (chiral clock flux) helps deconfinement; Z3 phases = X-stabilizer sector choice, 3-sublattice realisation on the triangular lattice |
+| Local-code frontier (12778) | exhaustive 8177 bipartitions: best R x hopping class size ~ 29-33; 8+6 (R = 6.04) is optimal among splits keeping all 4 holomorphic invariants; other track's 19-site split R = 1.39 (not deconfined) |
+| Baryon triality (12778) | Delta B = Q_4 (mod 3) on all gauge-neutral operators = generation-blind Z3 (0,1,2,1,1): baryon triality; colour checks only remove Delta B = +-3; lepton number NOT protected; Z3-SU(2)^2 anomaly cancels only for N_gen = 0 mod 3 (matches Garcia-Etxebarria-Montero) |
+| 8+6 end to end (12778) | exact couplings -> 3x4 torus: topological degeneracy for g/Delta <= 0.20, lost by 0.25 (edge 0.227); other track's mixed term only raises g_m/J |
+| Potts order (12778) | 3D 3-state Potts class: weakly first order with xi ~ 10 (literature) >> our L <= 5, W = 3; finite-size softening is expected |
+| Simultaneous caging (12779) | exhaustive 3^15 Z3 search on |C + D g^2| (D = other track's mixed term): balanced 15-qutrit g_m/abs(J) 41-884 incl. mixed term (C-only pattern collapses to 2.3-7.6 at g >= 0.2); caging capacity floor(r/2): original 5, balanced 4, local 1 -- large hopping classes are a resource |
+| Hopping = RPV operators (12779) | balanced-code hopping class = 7 gauge-neutral L=+1 operators (LLe^c, LQd^c, LQ-bar u-bar^c: the triality-allowed set) + 9 coloured Y=4/3, B=2/3 partners; colour flux cancels the coloured family exactly (1+omega+omega^2 = 0): SM colour holonomy alone gives 4x, best SM holonomy 7.1x -> exact g_m/abs(J) 7.9-16.7 (deconfined) |
+| Charged-scalar theorem (12779) | all 102 gauge-neutral Delta B = 0 four-field operators: code-allowed iff factorisable into two charge +-1 Yukawa pairs (charged-scalar / off-diagonal bidoublet exchange); vector currents and neutral-scalar components forbidden; weight-3 RPV-type operators only with nu^c (munuSSM-like) |
+| Protocol via h (12779) | t_ab ~ h^4.5 to h = 0.4 then multiplet breakdown (241 partners at h = 0.5): best gain 2.7x -- no microscopic tuning reaches 10^3 |
+| Potts order (12779) | Q = 3 is 0.4-0.8 above Q_c(3D) = 2.2-2.62: walking / complex-CFT pseudocriticality; fuzzy-sphere study (PRB 112, 024436) concludes discontinuous |
+| Universal colour filtering (12779 addendum) | every SM-labelled code: hopping class = gauge-neutral triality-allowed set (LLe^c, LQd^c, LQ-bar u-bar^c) + coloured (S-tilde_1-like 3-bar,1,4/3) partners; colour flux kills the coloured family exactly; the 8+6 ancilla chain works because it has NO coloured reps; hierarchy: 8+6 deconfined bare, balanced by SM colour flux, original needs component phases |
+| Exact nonperturbative cages (12779 addendum) | exact |J| optimisation places an exact zero at any g; broad for balanced/8+6 (8+6: 49-438 vs Z3 24-35); original code minimax 14.6/138/443 at g/Delta 0.2/0.25/0.3 (limited by g_m ~ g^7 below 0.17) |
+| Cylinder DMRG (12779 addendum) | W = 3, 4 transitions at g/J ~ 3.87, 3.96 show xi doubling chi 100 -> 200 (quasi-1D criticality); interim 'flat xi_max' withdrawn; 2D order rests on literature |
+| Family vs colour (12779 addendum) | 45-qutrit 3-generation code: family-SU(3) holonomy is a global phase on every hopping class -- the caging SU(3) is colour |
+| Minimal caging ingredient (12780) | SM holonomy + Z3 phases on just TWO sites reaches the global Z3 caging optimum (balanced 140x, original 169x) |
+| Emergent gauge charge (12780) | code logical charge c = 2(T3_L + T3_R) mod 3 exactly: custodial left-right Cartan, outside the SM span; unifies the charged-scalar theorem and the LR twist; E8 dictionary is categorical only |
+| 15-qutrit deconfined SM code (12780) | colour-free single-check codes (extra check along LLe^c / LQd^c triple): exact g_m/J 4.22, 3.52 at g/Delta 0.05, 0.1 -- deconfined with 15 qutrits, no ancilla, no phases (g/Delta < 0.13); best code in both families is colour-free (corr -0.55, -0.89) |
+| Exact Shor cage (12780) | qutrit Shor block-phase cage: separate J = 0 to all orders (1e-15); full 1.6M-state simultaneous model built; uncaged simultaneous J 41% below separate (matter suppresses hopping) |
+| Gravity finite-field obstruction (12780) | other track's mod-3 spin-2 rank loss = characteristic-3 null diagonal (3q^2 = 0): every ternary field has isotropic 3D lattice momenta, F7/F13 with small L have none -- keep Z3 in phases, not in the field |
+| N-dressed RPV (12780) | L Q d^c N^2 with M = M_GUT needs <nu^c> ~ (3-6)e14 GeV for 0.05 eV neutrinos = the type-I seesaw scale (ratio 0.55-0.97): comparable RPV-loop and seesaw contributions |

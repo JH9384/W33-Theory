@@ -1,0 +1,25 @@
+function run(){
+const I=n=>Array.from({length:n},(_,i)=>i),sum=a=>a.reduce((s,x)=>s+x,0),dot=(a,b)=>sum(a.map((x,i)=>x*b[i])),ok=(v,m)=>{if(!v)throw Error(m)},bits=x=>I(4).map(i=>(x>>i)&1),comb=(a,k)=>k===0?[[]]:a.flatMap((x,i)=>comb(a.slice(i+1),k-1).map(y=>[x,...y])),perm=a=>a.length?a.flatMap((x,i)=>perm(a.filter((_,j)=>j!==i)).map(y=>[x,...y])):[[]];
+function inv(a){let n=a.length,b=a.map((r,i)=>[...r,...I(n).map(j=>+(i===j))]);for(let i=0;i<n;i++){let k=b.findIndex((r,j)=>j>=i&&Math.abs(r[i])>1e-12);ok(k>=0,"inverse");[b[i],b[k]]=[b[k],b[i]];let d=b[i][i];b[i]=b[i].map(x=>x/d);for(let j=0;j<n;j++)if(j!==i){let d=b[j][i];b[j]=b[j].map((x,k)=>x-d*b[i][k])}}return b.map(r=>r.slice(n))}
+const mul=(a,b)=>a.map(r=>b[0].map((_,j)=>sum(r.map((x,i)=>x*b[i][j])))),bary=B=>[[sum(B.flat()),...B.map(r=>-sum(r))],...B.map(r=>[-sum(r),...r])];
+function eig(a){a=a.map(r=>r.slice());let n=a.length;for(let k=0;k<80*n*n;k++){let p=0,q=1,m=0;for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)if(Math.abs(a[i][j])>m){m=Math.abs(a[i][j]);p=i;q=j}if(m<1e-11)return a.map((r,i)=>r[i]).sort((a,b)=>a-b);let t=.5*Math.atan2(2*a[p][q],a[q][q]-a[p][p]),c=Math.cos(t),s=Math.sin(t),u=a[p][p],v=a[q][q],w=a[p][q];a[p][p]=c*c*u+s*s*v-2*c*s*w;a[q][q]=s*s*u+c*c*v+2*c*s*w;a[p][q]=a[q][p]=0;for(let j=0;j<n;j++)if(j!==p&&j!==q){u=a[j][p];v=a[j][q];a[j][p]=a[p][j]=c*u-s*v;a[j][q]=a[q][j]=s*u+c*v}}throw Error("eig")}
+const E=comb(I(5),2),T=comb(I(5),3),local=[];
+for(let p of perm(I(4))){let v=[0];for(let i of p)v.push(v.at(-1)|(1<<i));let len=(i,j)=>sum(bits(v[i]^v[j])),G=I(4).map(i=>I(4).map(j=>(len(0,i+1)+len(0,j+1)-len(i+1,j+1))/2)),B=inv(G),M=bary(B);
+let dtheta=E.map(([u,w])=>{let de=(i,j)=>+(Math.min(i,j)===u&&Math.max(i,j)===w),dG=I(4).map(i=>I(4).map(j=>(de(0,i+1)+de(0,j+1)-de(i+1,j+1))/2)),dM=bary(mul(mul(B,dG),B).map(r=>r.map(x=>-x)));return T.map(t=>{let [i,j]=I(5).filter(i=>!t.includes(i)),D=Math.sqrt(M[i][i]*M[j][j]),cos=-M[i][j]/D,dc=-dM[i][j]/D-cos*.5*(dM[i][i]/M[i][i]+dM[j][j]/M[j][j]);return -dc/Math.sqrt(1-cos*cos)})});
+let dA=E.map(([i,j])=>T.map(t=>{if(!t.includes(i)||!t.includes(j))return 0;let k=t.find(k=>k!==i&&k!==j),a=len(i,j),b=len(i,k),c=len(j,k),area=Math.sqrt(2*(a*b+a*c+b*c)-a*a-b*b-c*c)/4;return (b+c-a)/(16*area)}));let H=E.map((_,i)=>E.map((_,j)=>-dot(dA[i],dtheta[j])));local.push({H,edges:E.map(([i,j])=>({start:bits(v[i]),dir:(v[i]^v[j])-1}))})}
+function symbol(k){let re=I(15).map(()=>I(15).map(()=>0)),im=I(15).map(()=>I(15).map(()=>0));for(let {H,edges} of local)for(let i=0;i<10;i++)for(let j=0;j<10;j++){let a=edges[i],b=edges[j],t=dot(k,b.start.map((x,s)=>x-a.start[s]));re[a.dir][b.dir]+=H[i][j]*Math.cos(t);im[a.dir][b.dir]+=H[i][j]*Math.sin(t)}let err=Math.max(...re.flatMap((r,i)=>r.map((x,j)=>Math.hypot(x-re[j][i],im[i][j]+im[j][i]))));ok(err<1e-10,"hermitian");let gauge=I(4).map(mu=>I(15).map(i=>{let e=bits(i+1),t=dot(k,e);return [2*e[mu]*(Math.cos(t)-1),2*e[mu]*Math.sin(t)]})),gres=Math.max(...gauge.flatMap(v=>I(15).map(i=>Math.hypot(sum(re[i].map((x,j)=>x*v[j][0]-im[i][j]*v[j][1])),sum(re[i].map((x,j)=>x*v[j][1]+im[i][j]*v[j][0]))))));ok(gres<1e-10,"gauge");
+let full=[...re.map((r,i)=>[...r,...im[i].map(x=>-x)]),...re.map((r,i)=>[...im[i],...r])],ev=eig(full).filter((_,i)=>i%2===0);let h1=I(15).map(i=>{let e=bits(i+1),v=(e[0]-e[1])/Math.sqrt(2),t=dot(k,e)/2;return [v*Math.cos(t),v*Math.sin(t)]}),h2=I(15).map(i=>{let e=bits(i+1),v=Math.sqrt(2)*e[0]*e[1],t=dot(k,e)/2;return [v*Math.cos(t),v*Math.sin(t)]});
+function bil(a,b){return sum(a.map((x,i)=>sum(b.map((y,j)=>x[0]*(re[i][j]*y[0]-im[i][j]*y[1])+x[1]*(re[i][j]*y[1]+im[i][j]*y[0])))))}
+return {k,gauge_residual:gres,hermitian_residual:err,eigenvalues:ev,TT_metric_block:[[bil(h1,h1),bil(h1,h2)],[bil(h2,h1),bil(h2,h2)]],body_diagonal_norm:Math.hypot(...re[14],...im[14])}}
+
+function transversePolynomial(){
+ let terms=[new Map,new Map,new Map];for(let {H,edges} of local)for(let i=0;i<10;i++)for(let j=0;j<10;j++){let a=edges[i],b=edges[j],ea=bits(a.dir+1),eb=bits(b.dir+1),v=[(ea[0]-ea[1])/Math.sqrt(2),Math.sqrt(2)*ea[0]*ea[1]],w=[(eb[0]-eb[1])/Math.sqrt(2),Math.sqrt(2)*eb[0]*eb[1]],d=[2*(b.start[2]-a.start[2])+eb[2]-ea[2],2*(b.start[3]-a.start[3])+eb[3]-ea[3]];if(d[0]<0||(d[0]===0&&d[1]<0))d=d.map(x=>-x);let k=d.join(",");for(let [m,x] of [[0,v[0]*w[0]],[1,v[1]*w[1]],[2,v[0]*w[1]]])terms[m].set(k,(terms[m].get(k)||0)+H[i][j]*x)}
+ let polynomials=terms.map(m=>[...m].filter(([k,v])=>Math.abs(v)>1e-10).map(([k,v])=>({phase:k.split(",").map(Number),coefficient:Math.round(v*192)/192})));
+ for(let p of [.03,.15,.4])for(let q of [.04,.17,.5]){let A=symbol([0,0,p,q]).TT_metric_block;let values=polynomials.map(t=>sum(t.map(x=>x.coefficient*Math.cos((x.phase[0]*p+x.phase[1]*q)/2))));ok(Math.max(Math.abs(values[0]-A[0][0]),Math.abs(values[1]-A[1][1]),Math.abs(values[2]-A[0][1]))<1e-10,"polynomial")}
+ return polynomials
+}
+let polynomials=transversePolynomial();
+
+let rows=[];for(let p of [.5,.25,.125,.0625,.03125])for(let a of [[0,0,p,0],[0,0,0,p],[0,0,p,p],[p,2*p,3*p,4*p]])rows.push(symbol(a));return {simplices:local.length,edge_types:15,rows,transverse_polynomials:polynomials}
+}
+console.log(JSON.stringify(run(),null,2));
